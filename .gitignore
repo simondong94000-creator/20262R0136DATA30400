@@ -1,0 +1,9 @@
+project_release/
+outputs/
+*.npy
+*.pt
+*.pkl
+*.csv
+*.safetensors
+*.bin
+.ipynb_checkpoints/
