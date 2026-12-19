@@ -69,7 +69,7 @@ Run All Cells*). The last cell writes the final submission:
 ### Option A — use the trained models (fast, ~2 h on an L4)
 
 1. Download the trained models and cached results from Google Drive:
-   **<LINK_TO_GOOGLE_DRIVE>**
+   **https://drive.google.com/drive/folders/14CzcLEEAzMU2uYkolgNuhcC0XRoDY2I7?usp=drive_link**
 2. Unzip the archive next to the notebook so that the folder `outputs_e5/` contains `bi_encoder/`,
    `cross_encoder_best/` and `late_interaction.pt`.
 3. Set `FORCE_RETRAIN = False` in **every** cell where it appears (configuration cell, before the bi-encoder and
